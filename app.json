@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "expense-tracker",
+    "slug": "expense-tracker",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.expensetracker"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cb443f6c-9c71-4ee4-8840-a0f133409161"
+      }
+    }
+  }
+}
